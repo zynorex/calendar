@@ -1,0 +1,203 @@
+.gridContainer {
+  padding: 16px 20px 20px;
+  background: var(--bg-card);
+}
+
+/* ========== DAY HEADERS ========== */
+.dayHeaders {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  margin-bottom: 8px;
+}
+
+.dayHeader {
+  text-align: center;
+  padding: 8px 0;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+.weekendHeader {
+  color: rgba(239, 68, 68, 0.5);
+}
+
+/* ========== GRID ========== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+/* ========== DAY CELL ========== */
+.day {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  animation: fadeIn 0.3s ease both;
+  outline: none;
+  user-select: none;
+}
+
+.day:hover:not(:disabled) {
+  background: var(--bg-hover);
+  transform: scale(1.08);
+  z-index: 1;
+}
+
+.day:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.dayNumber {
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1;
+  z-index: 1;
+}
+
+/* ========== OTHER MONTH ========== */
+.otherMonth {
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.otherMonth .dayNumber {
+  color: var(--text-muted);
+}
+
+/* ========== WEEKEND ========== */
+.weekend .dayNumber {
+  color: var(--weekend-color);
+  opacity: 0.7;
+}
+
+/* ========== TODAY ========== */
+.today {
+  background: var(--today-bg);
+  border: 1px solid var(--today-border);
+  animation: todayPulse 3s ease-in-out infinite;
+}
+
+.today .dayNumber {
+  font-weight: 700;
+  color: var(--accent-primary);
+}
+
+.todayDot {
+  position: absolute;
+  bottom: 4px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+}
+
+/* ========== HOLIDAY ========== */
+.holiday {
+  position: relative;
+}
+
+.holidayDot {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--holiday-color);
+  box-shadow: 0 0 6px rgba(244, 114, 182, 0.4);
+}
+
+/* ========== RANGE SELECTION ========== */
+.inRange {
+  background: var(--range-bg);
+  border-radius: 0;
+}
+
+.inRange .dayNumber {
+  color: var(--accent-primary);
+}
+
+.rangeStart {
+  background: linear-gradient(135deg, var(--accent-start), var(--accent-secondary));
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+  box-shadow: 0 0 16px rgba(129, 140, 248, 0.25);
+}
+
+.rangeStart .dayNumber {
+  color: white;
+  font-weight: 700;
+}
+
+.rangeEnd {
+  background: linear-gradient(135deg, var(--accent-secondary), var(--accent-end));
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  box-shadow: 0 0 16px rgba(192, 132, 252, 0.25);
+}
+
+.rangeEnd .dayNumber {
+  color: white;
+  font-weight: 700;
+}
+
+.singleSelect {
+  border-radius: var(--radius-sm);
+}
+
+.rangeStart:hover, .rangeEnd:hover {
+  transform: scale(1.12);
+}
+
+/* ========== MOBILE ========== */
+@media (max-width: 768px) {
+  .gridContainer {
+    padding: 12px 12px 16px;
+  }
+  
+  .dayNumber {
+    font-size: 0.8rem;
+  }
+  
+  .dayHeader {
+    font-size: 0.6rem;
+    padding: 6px 0;
+  }
+  
+  .day {
+    border-radius: 6px;
+  }
+  
+  .todayDot {
+    width: 3px;
+    height: 3px;
+    bottom: 3px;
+  }
+  
+  .holidayDot {
+    width: 4px;
+    height: 4px;
+    top: 3px;
+    right: 3px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dayNumber {
+    font-size: 0.72rem;
+  }
+}
