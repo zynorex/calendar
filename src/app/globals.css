@@ -12,23 +12,23 @@
   --text-primary: #f0f0f5;
   --text-secondary: #a0a0b8;
   --text-muted: #6a6a82;
-  --text-accent: #818cf8;
+  --text-accent: #0ea5e9;
   
-  --accent-primary: #818cf8;
-  --accent-secondary: #6366f1;
-  --accent-glow: rgba(129, 140, 248, 0.15);
-  --accent-start: #818cf8;
-  --accent-end: #c084fc;
+  --accent-primary: #0ea5e9;
+  --accent-secondary: #3b82f6;
+  --accent-glow: rgba(14, 165, 233, 0.15);
+  --accent-start: #0ea5e9;
+  --accent-end: #2563eb;
   
   --border-subtle: rgba(255, 255, 255, 0.06);
   --border-medium: rgba(255, 255, 255, 0.1);
-  --border-accent: rgba(129, 140, 248, 0.3);
+  --border-accent: rgba(14, 165, 233, 0.3);
   
-  --range-bg: rgba(129, 140, 248, 0.08);
-  --range-border: rgba(129, 140, 248, 0.15);
+  --range-bg: rgba(14, 165, 233, 0.08);
+  --range-border: rgba(14, 165, 233, 0.15);
   
-  --today-bg: rgba(129, 140, 248, 0.12);
-  --today-border: rgba(129, 140, 248, 0.5);
+  --today-bg: rgba(14, 165, 233, 0.12);
+  --today-border: rgba(14, 165, 233, 0.5);
   
   --holiday-color: #f472b6;
   --weekend-color: #ef4444;
@@ -37,7 +37,7 @@
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
   --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
   --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.6);
-  --shadow-glow: 0 0 40px rgba(129, 140, 248, 0.1);
+  --shadow-glow: 0 0 40px rgba(14, 165, 233, 0.1);
   
   --radius-sm: 8px;
   --radius-md: 12px;
@@ -82,9 +82,9 @@ body::before {
   right: 0;
   bottom: 0;
   background: 
-    radial-gradient(ellipse 800px 600px at 20% 20%, rgba(129, 140, 248, 0.04) 0%, transparent 70%),
-    radial-gradient(ellipse 600px 400px at 80% 80%, rgba(192, 132, 252, 0.03) 0%, transparent 70%),
-    radial-gradient(ellipse 1200px 800px at 50% 50%, rgba(99, 102, 241, 0.02) 0%, transparent 70%);
+    radial-gradient(ellipse 800px 600px at 20% 20%, rgba(14, 165, 233, 0.04) 0%, transparent 70%),
+    radial-gradient(ellipse 600px 400px at 80% 80%, rgba(37, 99, 235, 0.03) 0%, transparent 70%),
+    radial-gradient(ellipse 1200px 800px at 50% 50%, rgba(59, 130, 246, 0.02) 0%, transparent 70%);
   pointer-events: none;
   z-index: 0;
 }
@@ -110,7 +110,7 @@ body::before {
 
 /* ========== SELECTION ========== */
 ::selection {
-  background: rgba(129, 140, 248, 0.3);
+  background: rgba(14, 165, 233, 0.3);
   color: var(--text-primary);
 }
 
@@ -161,8 +161,8 @@ body::before {
 }
 
 @keyframes todayPulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(129, 140, 248, 0.3); }
-  50% { box-shadow: 0 0 0 4px rgba(129, 140, 248, 0); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.3); }
+  50% { box-shadow: 0 0 0 4px rgba(14, 165, 233, 0); }
 }
 
 @keyframes float {

@@ -136,7 +136,7 @@
 .rangeStart {
   background: linear-gradient(135deg, var(--accent-start), var(--accent-secondary));
   border-radius: var(--radius-sm) 0 0 var(--radius-sm);
-  box-shadow: 0 0 16px rgba(129, 140, 248, 0.25);
+  box-shadow: 0 0 16px rgba(14, 165, 233, 0.25);
 }
 
 .rangeStart .dayNumber {
@@ -147,7 +147,7 @@
 .rangeEnd {
   background: linear-gradient(135deg, var(--accent-secondary), var(--accent-end));
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-  box-shadow: 0 0 16px rgba(192, 132, 252, 0.25);
+  box-shadow: 0 0 16px rgba(37, 99, 235, 0.25);
 }
 
 .rangeEnd .dayNumber {
